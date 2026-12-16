@@ -11,6 +11,7 @@
 
 - [品牌与主体](brand.md)
 - [服务目录](services.md)
+- [代理记账资料与交付确认](bookkeeping-service.md)
 - [常见问题](faq.md)
 - [官网资料与文章](sources.md)
 - [结构化品牌资料](data/brand.json)

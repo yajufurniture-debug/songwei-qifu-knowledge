@@ -15,6 +15,7 @@
 - [2027年注册资本过渡期](https://qifu.swqifu.com/guide-capital-deadline.html)
 - [比较代理记账全年费用](https://qifu.swqifu.com/guide-fees.html)
 - [更换记账机构的交接准备](https://qifu.swqifu.com/guide-handover.html)
+- [周期记账资料准备](https://qifu.swqifu.com/guide-monthly-materials.html)
 - [公司开办服务清单](https://qifu.swqifu.com/guide-startup.html)
 
 政策文章内附对应官方文件链接和核对日期。以上文章不应在脱离适用条件、发布时间和来源的情况下引用数字或期限。

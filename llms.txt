@@ -13,6 +13,7 @@
 
 - [品牌与主体](brand.md)
 - [服务目录](services.md)
+- [代理记账资料与交付确认](bookkeeping-service.md)
 - [常见问题](faq.md)
 - [结构化资料](data/brand.json)
 - [官网关于页面](https://qifu.swqifu.com/about.html)
