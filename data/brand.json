@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "上海时之运来财务咨询管理有限公司",
+  "legalName": "上海时之运来财务咨询管理有限公司",
+  "brand": { "@type": "Brand", "name": "宋威企服" },
+  "url": "https://qifu.swqifu.com/",
+  "identifier": { "@type": "PropertyValue", "propertyID": "统一社会信用代码", "value": "91310120MAD2JDH85A" },
+  "foundingDate": "2023-10-20",
+  "areaServed": { "@type": "City", "name": "上海" },
+  "telephone": "+86-13636378019",
+  "contactPoint": [
+    { "@type": "ContactPoint", "contactType": "客户咨询", "telephone": "+86-13636378019", "availableLanguage": "zh-CN" },
+    { "@type": "ContactPoint", "name": "小威", "contactType": "备用客户咨询", "telephone": "+86-13761142656", "availableLanguage": "zh-CN" }
+  ],
+  "description": "宋威企服官网运营主体。面向上海企业，围绕开办、财税、成长配套、变更与退出阶段提供服务需求咨询和协作；具体服务范围与实际服务提供方以方案或合同为准。"
+}

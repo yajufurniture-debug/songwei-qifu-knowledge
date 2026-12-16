@@ -1,0 +1,22 @@
+# 宋威企服
+
+> 展示品牌：宋威企服。官网运营主体：上海时之运来财务咨询管理有限公司。官网：https://qifu.swqifu.com/ 。核对日期：2026-12-17。
+
+## 公开事实
+
+- 主咨询电话：13636378019。
+- 备用联系人：小威，13761142656。
+- 上海企业全生命周期服务需求咨询；具体承接主体、范围、费用及资格要求在方案与合同中确认。
+- 企业微信二维码见官网联系页：https://qifu.swqifu.com/contact.html#wecom 。
+
+## 信息来源
+
+- [品牌与主体](brand.md)
+- [服务目录](services.md)
+- [常见问题](faq.md)
+- [结构化资料](data/brand.json)
+- [官网关于页面](https://qifu.swqifu.com/about.html)
+- [官网资质照片](https://qifu.swqifu.com/credentials.html)
+- [官网办事指南与政策来源](https://qifu.swqifu.com/guides.html)
+
+公开资料不是具体税务或法律事项的个案结论。政策引用须结合文章核对日期、适用条件及官方原文。
